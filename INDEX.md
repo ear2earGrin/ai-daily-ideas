@@ -2,10 +2,11 @@
 
 Generated from `ideas/*.md` frontmatter.
 
-Total ideas: 161
+Total ideas: 162
 
 | Date | Idea | Status | Category | Effort | Monetization | Tags |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-29 | [Same-Week Agent Production Floor Pack for Solo Operators](ideas/2026-11-29-agent-production-floor-pack.md) | ready | agent production and reliability operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `production`, `reliability`, `verification`, `reward-hacking`, `context`, `ownership`, `services`, `b2b` |
 | 2026-11-28 | [Same-Week Free Agent Completion Alert Pack for Solo Operators](ideas/2026-11-28-free-agent-alert-pack.md) | ready | agent notifications and free-tier ops | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `alerts`, `email`, `cloudflare`, `notifications`, `free-tier`, `services`, `b2b` |
 | 2026-11-27 | [Same-Week Problem-Post Customer Pack for Indie Builders](ideas/2026-11-27-problem-post-customer-pack.md) | ready | customer discovery and distribution | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `distribution`, `leads`, `outreach`, `problem-posts`, `services`, `b2b` |
 | 2026-11-26 | [Same-Week Agent Scale Floor Pack for Solo Operators](ideas/2026-11-26-agent-scale-floor-pack.md) | ready | agent operations and scaling | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `scale`, `review`, `approval`, `handoff`, `architecture`, `exception`, `services`, `b2b` |
@@ -20,6 +21,10 @@ Total ideas: 161
 | 2026-11-18 | [Same-Week Agent Token Efficiency Audit Pack for Solo Operators](ideas/2026-11-18-agent-token-efficiency-audit-pack.md) | ready | agent cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `tokens`, `cost`, `efficiency`, `waste`, `caching`, `routing`, `budget`, `services`, `b2b` |
 
 ## Summaries
+
+### [Same-Week Agent Production Floor Pack for Solo Operators](ideas/2026-11-29-agent-production-floor-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s agent stack, logs, and workflows into a cited production floor pack with ownership runbook, verification checklists for “done” claims, least-privilege rules, durable scheduling notes, and paste-ready mitigations so the solo can ship agents that survive real use instead of laptop demos.
 
 ### [Same-Week Free Agent Completion Alert Pack for Solo Operators](ideas/2026-11-28-free-agent-alert-pack.md)
 
