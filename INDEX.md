@@ -2,10 +2,11 @@
 
 Generated from `ideas/*.md` frontmatter.
 
-Total ideas: 163
+Total ideas: 164
 
 | Date | Idea | Status | Category | Effort | Monetization | Tags |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-01 | [Same-Week Boring-Half Ops File Pack for Solo Operators](ideas/2026-12-01-boring-half-ops-file-pack.md) | ready | solo ops and agent memory | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `invoicing`, `follow-up`, `scheduling`, `context`, `files`, `ops`, `services`, `b2b` |
 | 2026-11-30 | [Same-Week Company Brain Schema Pack for Solo Operators](ideas/2026-11-30-company-brain-schema-pack.md) | ready | agent memory and operating systems | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `company-brain`, `schema`, `memory`, `ontology`, `rules`, `operating-system`, `services`, `b2b` |
 | 2026-11-29 | [Same-Week Agent Production Floor Pack for Solo Operators](ideas/2026-11-29-agent-production-floor-pack.md) | ready | agent production and reliability operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `production`, `reliability`, `verification`, `reward-hacking`, `context`, `ownership`, `services`, `b2b` |
 | 2026-11-28 | [Same-Week Free Agent Completion Alert Pack for Solo Operators](ideas/2026-11-28-free-agent-alert-pack.md) | ready | agent notifications and free-tier ops | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `alerts`, `email`, `cloudflare`, `notifications`, `free-tier`, `services`, `b2b` |
@@ -22,6 +23,10 @@ Total ideas: 163
 | 2026-11-18 | [Same-Week Agent Token Efficiency Audit Pack for Solo Operators](ideas/2026-11-18-agent-token-efficiency-audit-pack.md) | ready | agent cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `tokens`, `cost`, `efficiency`, `waste`, `caching`, `routing`, `budget`, `services`, `b2b` |
 
 ## Summaries
+
+### [Same-Week Boring-Half Ops File Pack for Solo Operators](ideas/2026-12-01-boring-half-ops-file-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s current invoicing, follow-up, and scheduling process into a cited set of 4–6 durable Markdown files and paste-ready agent prompts so one model can run the boring half without constant re-explanation or context rot.
 
 ### [Same-Week Company Brain Schema Pack for Solo Operators](ideas/2026-11-30-company-brain-schema-pack.md)
 
