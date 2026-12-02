@@ -2,10 +2,11 @@
 
 Generated from `ideas/*.md` frontmatter.
 
-Total ideas: 164
+Total ideas: 165
 
 | Date | Idea | Status | Category | Effort | Monetization | Tags |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-02 | [Same-Week Event-Driven Agent Trigger Pack for Solo Operators](ideas/2026-12-02-event-driven-agent-trigger-pack.md) | ready | agent cost and reliability operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `event-driven`, `triggers`, `polling`, `tokens`, `cost`, `reliability`, `services`, `b2b` |
 | 2026-12-01 | [Same-Week Boring-Half Ops File Pack for Solo Operators](ideas/2026-12-01-boring-half-ops-file-pack.md) | ready | solo ops and agent memory | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `invoicing`, `follow-up`, `scheduling`, `context`, `files`, `ops`, `services`, `b2b` |
 | 2026-11-30 | [Same-Week Company Brain Schema Pack for Solo Operators](ideas/2026-11-30-company-brain-schema-pack.md) | ready | agent memory and operating systems | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `company-brain`, `schema`, `memory`, `ontology`, `rules`, `operating-system`, `services`, `b2b` |
 | 2026-11-29 | [Same-Week Agent Production Floor Pack for Solo Operators](ideas/2026-11-29-agent-production-floor-pack.md) | ready | agent production and reliability operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `production`, `reliability`, `verification`, `reward-hacking`, `context`, `ownership`, `services`, `b2b` |
@@ -23,6 +24,10 @@ Total ideas: 164
 | 2026-11-18 | [Same-Week Agent Token Efficiency Audit Pack for Solo Operators](ideas/2026-11-18-agent-token-efficiency-audit-pack.md) | ready | agent cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `tokens`, `cost`, `efficiency`, `waste`, `caching`, `routing`, `budget`, `services`, `b2b` |
 
 ## Summaries
+
+### [Same-Week Event-Driven Agent Trigger Pack for Solo Operators](ideas/2026-12-02-event-driven-agent-trigger-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s scheduled polling agent routines into a cited event-driven trigger pack with narrow wake rules, config snippets, and measured savings so agents only run when something actually changes.
 
 ### [Same-Week Boring-Half Ops File Pack for Solo Operators](ideas/2026-12-01-boring-half-ops-file-pack.md)
 
