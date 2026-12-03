@@ -2,10 +2,11 @@
 
 Generated from `ideas/*.md` frontmatter.
 
-Total ideas: 165
+Total ideas: 166
 
 | Date | Idea | Status | Category | Effort | Monetization | Tags |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 | [Same-Week Agent Session Handoff Pack for Solo Operators](ideas/2026-12-03-agent-session-handoff-pack.md) | ready | agent reliability and long-running ops | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `handoff`, `progress-file`, `session`, `memory`, `context`, `features`, `verification`, `services`, `b2b` |
 | 2026-12-02 | [Same-Week Event-Driven Agent Trigger Pack for Solo Operators](ideas/2026-12-02-event-driven-agent-trigger-pack.md) | ready | agent cost and reliability operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `event-driven`, `triggers`, `polling`, `tokens`, `cost`, `reliability`, `services`, `b2b` |
 | 2026-12-01 | [Same-Week Boring-Half Ops File Pack for Solo Operators](ideas/2026-12-01-boring-half-ops-file-pack.md) | ready | solo ops and agent memory | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `invoicing`, `follow-up`, `scheduling`, `context`, `files`, `ops`, `services`, `b2b` |
 | 2026-11-30 | [Same-Week Company Brain Schema Pack for Solo Operators](ideas/2026-11-30-company-brain-schema-pack.md) | ready | agent memory and operating systems | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `company-brain`, `schema`, `memory`, `ontology`, `rules`, `operating-system`, `services`, `b2b` |
@@ -24,6 +25,10 @@ Total ideas: 165
 | 2026-11-18 | [Same-Week Agent Token Efficiency Audit Pack for Solo Operators](ideas/2026-11-18-agent-token-efficiency-audit-pack.md) | ready | agent cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `tokens`, `cost`, `efficiency`, `waste`, `caching`, `routing`, `budget`, `services`, `b2b` |
 
 ## Summaries
+
+### [Same-Week Agent Session Handoff Pack for Solo Operators](ideas/2026-12-03-agent-session-handoff-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s multi-session agent project into a cited handoff pack with living progress file, failing feature list, session-start checklist, and paste-ready instructions so new sessions continue instead of starting blank or declaring done early.
 
 ### [Same-Week Event-Driven Agent Trigger Pack for Solo Operators](ideas/2026-12-02-event-driven-agent-trigger-pack.md)
 
