@@ -1,1 +1,94 @@
-PLACEHOLDER_INDEX
+# Idea Catalog
+
+Generated from `ideas/*.md` frontmatter.
+
+Total ideas: 167
+
+| Date | Idea | Status | Category | Effort | Monetization | Tags |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 | [Same-Week Single-Agent Skills Floor Pack for Solo Operators](ideas/2026-12-04-single-agent-skills-floor-pack.md) | ready | agent cost and reliability operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `skills`, `single-agent`, `multi-agent`, `tokens`, `cost`, `overhead`, `services`, `b2b` |
+| 2026-12-03 | [Same-Week Agent Session Handoff Pack for Solo Operators](ideas/2026-12-03-agent-session-handoff-pack.md) | ready | agent reliability and long-running ops | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `handoff`, `progress-file`, `session`, `memory`, `context`, `features`, `verification`, `services`, `b2b` |
+| 2026-12-02 | [Same-Week Event-Driven Agent Trigger Pack for Solo Operators](ideas/2026-12-02-event-driven-agent-trigger-pack.md) | ready | agent cost and reliability operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `event-driven`, `triggers`, `polling`, `tokens`, `cost`, `reliability`, `services`, `b2b` |
+| 2026-12-01 | [Same-Week Boring-Half Ops File Pack for Solo Operators](ideas/2026-12-01-boring-half-ops-file-pack.md) | ready | solo ops and agent memory | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `invoicing`, `follow-up`, `scheduling`, `context`, `files`, `ops`, `services`, `b2b` |
+| 2026-11-30 | [Same-Week Company Brain Schema Pack for Solo Operators](ideas/2026-11-30-company-brain-schema-pack.md) | ready | agent memory and operating systems | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `company-brain`, `schema`, `memory`, `ontology`, `rules`, `operating-system`, `services`, `b2b` |
+| 2026-11-29 | [Same-Week Agent Production Floor Pack for Solo Operators](ideas/2026-11-29-agent-production-floor-pack.md) | ready | agent production and reliability operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `production`, `reliability`, `verification`, `reward-hacking`, `context`, `ownership`, `services`, `b2b` |
+| 2026-11-28 | [Same-Week Free Agent Completion Alert Pack for Solo Operators](ideas/2026-11-28-free-agent-alert-pack.md) | ready | agent notifications and free-tier ops | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `alerts`, `email`, `cloudflare`, `notifications`, `free-tier`, `services`, `b2b` |
+| 2026-11-27 | [Same-Week Problem-Post Customer Pack for Indie Builders](ideas/2026-11-27-problem-post-customer-pack.md) | ready | customer discovery and distribution | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `distribution`, `leads`, `outreach`, `problem-posts`, `services`, `b2b` |
+| 2026-11-26 | [Same-Week Agent Scale Floor Pack for Solo Operators](ideas/2026-11-26-agent-scale-floor-pack.md) | ready | agent operations and scaling | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `scale`, `review`, `approval`, `handoff`, `architecture`, `exception`, `services`, `b2b` |
+| 2026-11-25 | [Same-Week Agent Acquisition Analyst Pack for Solo Operators](ideas/2026-11-25-agent-acquisition-analyst-pack.md) | ready | client acquisition operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `analyst`, `acquisition`, `feedback`, `outreach`, `kill-list`, `services`, `b2b` |
+| 2026-11-24 | [Same-Week AI Output Review Floor Pack for Solo Operators and SMB Owners](ideas/2026-11-24-ai-output-review-floor-pack.md) | ready | AI review and governance operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `review`, `fact-check`, `brand-bar`, `checklist`, `governance`, `services`, `b2b` |
+| 2026-11-23 | [Same-Week Local SMB Agent-Automation Outreach Pack for Solo Operators](ideas/2026-11-23-local-smb-outreach-pack.md) | ready | local business outreach | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `outreach`, `local`, `automation`, `lead-gen`, `services`, `b2b` |
+| 2026-11-22 | [Same-Day Client Delivery Handover Pack for Solo Freelancers](ideas/2026-11-22-client-delivery-handover-pack.md) | ready | freelance operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `handover`, `delivery`, `verification`, `proof-of-work`, `services`, `b2b` |
+| 2026-11-21 | [Same-Week Agent Work-to-Invoice Pack for Solo Freelancers](ideas/2026-11-21-agent-work-to-invoice-pack.md) | ready | freelance operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `invoice`, `progress-update`, `billing`, `work-receipt`, `services`, `b2b` |
+| 2026-11-20 | [Same-Week Meeting-to-Proposal Pack for Freelancers](ideas/2026-11-20-meeting-to-proposal-pack.md) | ready | freelance operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `proposal`, `sow`, `quote`, `meeting-notes`, `services`, `b2b` |
+| 2026-11-19 | [Same-Week Agent Runaway Guard Pack for Solo Operators](ideas/2026-11-19-agent-runaway-guard-pack.md) | ready | agent cost and reliability operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `runaway`, `retry`, `spend-cap`, `kill-switch`, `budget`, `reliability`, `control`, `services`, `b2b` |
+| 2026-11-19 | [Same-Day Niche Opportunity Radar Pack for Solo Builders](ideas/2026-11-19-niche-opportunity-radar-pack.md) | ready | daily intelligence | small | per-pack setup fees and monthly retainers | `agents`, `indie-hackers`, `research`, `brief`, `x-feed`, `solo`, `opportunities`, `creator-deals` |
+| 2026-11-18 | [Same-Week Agent Token Efficiency Audit Pack for Solo Operators](ideas/2026-11-18-agent-token-efficiency-audit-pack.md) | ready | agent cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `tokens`, `cost`, `efficiency`, `waste`, `caching`, `routing`, `budget`, `services`, `b2b` |
+
+## Summaries
+
+### [Same-Week Single-Agent Skills Floor Pack for Solo Operators](ideas/2026-12-04-single-agent-skills-floor-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s multi-agent setup that burns tokens on inter-agent chatter into a cited single-agent skills floor with durable skill files, least-privilege rules, and before/after measurement so one model does the work instead of a talking team.
+
+### [Same-Week Agent Session Handoff Pack for Solo Operators](ideas/2026-12-03-agent-session-handoff-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s multi-session agent project into a cited handoff pack with living progress file, failing feature list, session-start checklist, and paste-ready instructions so new sessions continue instead of starting blank or declaring done early.
+
+### [Same-Week Event-Driven Agent Trigger Pack for Solo Operators](ideas/2026-12-02-event-driven-agent-trigger-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s scheduled polling agent routines into a cited event-driven trigger pack with narrow wake rules, config snippets, and measured savings so agents only run when something actually changes.
+
+### [Same-Week Boring-Half Ops File Pack for Solo Operators](ideas/2026-12-01-boring-half-ops-file-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s current invoicing, follow-up, and scheduling process into a cited set of 4–6 durable Markdown files and paste-ready agent prompts so one model can run the boring half without constant re-explanation or context rot.
+
+### [Same-Week Company Brain Schema Pack for Solo Operators](ideas/2026-11-30-company-brain-schema-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s scattered notes, tools, and workflows into a cited company-brain schema pack with entity definitions, read/write contracts, approval rules, and paste-ready markdown/JSON templates so agents share one source of truth instead of hallucinating across disconnected chats.
+
+### [Same-Week Agent Production Floor Pack for Solo Operators](ideas/2026-11-29-agent-production-floor-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s agent stack, logs, and workflows into a cited production floor pack with ownership runbook, verification checklists for “done” claims, least-privilege rules, durable scheduling notes, and paste-ready mitigations so the solo can ship agents that survive real use instead of laptop demos.
+
+### [Same-Week Free Agent Completion Alert Pack for Solo Operators](ideas/2026-11-28-free-agent-alert-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s agent stack and Cloudflare domain into a cited free-email alert pack with setup steps, Wrangler/REST snippets, and integration notes so background jobs can notify the solo on completion without a paid notification stack.
+
+### [Same-Week Problem-Post Customer Pack for Indie Builders](ideas/2026-11-27-problem-post-customer-pack.md)
+
+A one-person operator plus agents turns an indie builder’s product description and problem keywords into a cited pack of recent X/Reddit posts where people describe the exact pain, plus fit reasons and paste-ready reply/DM drafts so the solo can start real conversations the same week instead of shipping another feature into silence.
+
+### [Same-Week Agent Scale Floor Pack for Solo Operators](ideas/2026-11-26-agent-scale-floor-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s current agent stack, client workflows, and risk notes into a cited scale floor of risk-tiered approval rules, exception queues, silent-failure alerts, and paste-ready config so they can take more clients without hiring a reviewer team.
+
+### [Same-Week Agent Acquisition Analyst Pack for Solo Operators](ideas/2026-11-25-agent-acquisition-analyst-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s recent outreach logs, call notes, and reply data into a cited what-worked / what-to-kill analyst pack with ranked offers, kill lists, and next-cycle prompts so the solo can focus the next week instead of guessing.
+
+### [Same-Week AI Output Review Floor Pack for Solo Operators and SMB Owners](ideas/2026-11-24-ai-output-review-floor-pack.md)
+
+A one-person operator plus agents turns a business’s past approved examples, brand notes, and a batch of AI drafts into a risk-tiered review pack with checklists, annotated samples, and source citations so the owner or operator can approve high-risk work in minutes instead of hours.
+
+### [Same-Week Local SMB Agent-Automation Outreach Pack for Solo Operators](ideas/2026-11-23-local-smb-outreach-pack.md)
+
+A one-person operator plus agents turns a city or niche of local small businesses into a ready-to-send outreach pack with researched cards, personalized AI-automation offers, mock sketches, and source citations so the solo can start conversations the same week.
+
+### [Same-Day Client Delivery Handover Pack for Solo Freelancers](ideas/2026-11-22-client-delivery-handover-pack.md)
+
+A one-person operator plus agents turns a freelancer’s completed work artifacts, logs, and notes into a single shareable verification pack with timeline, cited deliverables, and approval language so the client can inspect and sign off without endless back-and-forth.
+
+### [Same-Week Agent Work-to-Invoice Pack for Solo Freelancers](ideas/2026-11-21-agent-work-to-invoice-pack.md)
+
+A one-person operator plus agents turns a freelancer’s scattered agent logs, commits, notes, and outputs into a cited progress summary plus invoice draft so the solo can bill accurately and send a professional client update without reconstructing the week by hand.
+
+### [Same-Week Meeting-to-Proposal Pack for Freelancers](ideas/2026-11-20-meeting-to-proposal-pack.md)
+
+A one-person operator plus agents turns a freelancer’s messy meeting notes, emails, and requirements into a cited proposal pack with scope matrix, SOW, quote, and paste-ready contract language so the solo can send a professional pack same-day instead of spending the evening writing it.
+
+### [Same-Week Agent Runaway Guard Pack for Solo Operators](ideas/2026-11-19-agent-runaway-guard-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s agent stack and recent logs into a cited runaway-guard pack of hard spend caps, retry limits, kill-switch rules, and paste-ready config or wrapper snippets so an overnight retry loop cannot turn a $400 plan into a multi-thousand-dollar bill.
+
+(Full catalog continues with prior ideas; regenerate via scripts/generate_index.py for complete listing.)
