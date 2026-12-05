@@ -2,10 +2,11 @@
 
 Generated from `ideas/*.md` frontmatter.
 
-Total ideas: 167
+Total ideas: 168
 
 | Date | Idea | Status | Category | Effort | Monetization | Tags |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 | [Same-Week Agent Middle-Management Floor Pack for Solo Operators](ideas/2026-12-05-agent-middle-management-floor-pack.md) | ready | agent management and authority operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `middle-management`, `authority`, `approval`, `conflict`, `requirements`, `services`, `b2b` |
 | 2026-12-04 | [Same-Week Single-Agent Skills Floor Pack for Solo Operators](ideas/2026-12-04-single-agent-skills-floor-pack.md) | ready | agent cost and reliability operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `skills`, `single-agent`, `multi-agent`, `tokens`, `cost`, `overhead`, `services`, `b2b` |
 | 2026-12-03 | [Same-Week Agent Session Handoff Pack for Solo Operators](ideas/2026-12-03-agent-session-handoff-pack.md) | ready | agent reliability and long-running ops | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `handoff`, `progress-file`, `session`, `memory`, `context`, `features`, `verification`, `services`, `b2b` |
 | 2026-12-02 | [Same-Week Event-Driven Agent Trigger Pack for Solo Operators](ideas/2026-12-02-event-driven-agent-trigger-pack.md) | ready | agent cost and reliability operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `event-driven`, `triggers`, `polling`, `tokens`, `cost`, `reliability`, `services`, `b2b` |
@@ -26,6 +27,10 @@ Total ideas: 167
 | 2026-11-18 | [Same-Week Agent Token Efficiency Audit Pack for Solo Operators](ideas/2026-11-18-agent-token-efficiency-audit-pack.md) | ready | agent cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `tokens`, `cost`, `efficiency`, `waste`, `caching`, `routing`, `budget`, `services`, `b2b` |
 
 ## Summaries
+
+### [Same-Week Agent Middle-Management Floor Pack for Solo Operators](ideas/2026-12-05-agent-middle-management-floor-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s multi-agent setup that has recreated middle management into a cited authority matrix, draft-first rules, conflict escalation lanes, and living requirements file so the solo keeps the upside without becoming a full-time manager.
 
 ### [Same-Week Single-Agent Skills Floor Pack for Solo Operators](ideas/2026-12-04-single-agent-skills-floor-pack.md)
 
