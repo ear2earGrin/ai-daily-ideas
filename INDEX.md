@@ -2,10 +2,11 @@
 
 Generated from `ideas/*.md` frontmatter.
 
-Total ideas: 168
+Total ideas: 169
 
 | Date | Idea | Status | Category | Effort | Monetization | Tags |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 | [Same-Week Agent Skill Vetting Floor Pack for Solo Operators](ideas/2026-12-06-agent-skill-vetting-floor-pack.md) | ready | agent security and skills operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `skills`, `security`, `MCP`, `vetting`, `least-privilege`, `supply-chain`, `services`, `b2b` |
 | 2026-12-05 | [Same-Week Agent Middle-Management Floor Pack for Solo Operators](ideas/2026-12-05-agent-middle-management-floor-pack.md) | ready | agent management and authority operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `middle-management`, `authority`, `approval`, `conflict`, `requirements`, `services`, `b2b` |
 | 2026-12-04 | [Same-Week Single-Agent Skills Floor Pack for Solo Operators](ideas/2026-12-04-single-agent-skills-floor-pack.md) | ready | agent cost and reliability operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `skills`, `single-agent`, `multi-agent`, `tokens`, `cost`, `overhead`, `services`, `b2b` |
 | 2026-12-03 | [Same-Week Agent Session Handoff Pack for Solo Operators](ideas/2026-12-03-agent-session-handoff-pack.md) | ready | agent reliability and long-running ops | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `handoff`, `progress-file`, `session`, `memory`, `context`, `features`, `verification`, `services`, `b2b` |
@@ -27,6 +28,10 @@ Total ideas: 168
 | 2026-11-18 | [Same-Week Agent Token Efficiency Audit Pack for Solo Operators](ideas/2026-11-18-agent-token-efficiency-audit-pack.md) | ready | agent cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `tokens`, `cost`, `efficiency`, `waste`, `caching`, `routing`, `budget`, `services`, `b2b` |
 
 ## Summaries
+
+### [Same-Week Agent Skill Vetting Floor Pack for Solo Operators](ideas/2026-12-06-agent-skill-vetting-floor-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s installed Claude Code / Codex / MCP skills and tool configs into a cited vetting pack with risk scores, duplicate flags, least-privilege recommendations, and paste-ready remediation so they stop YOLO-installing vulnerable or bloated skills.
 
 ### [Same-Week Agent Middle-Management Floor Pack for Solo Operators](ideas/2026-12-05-agent-middle-management-floor-pack.md)
 
