@@ -2,10 +2,11 @@
 
 Generated from `ideas/*.md` frontmatter.
 
-Total ideas: 169
+Total ideas: 170
 
 | Date | Idea | Status | Category | Effort | Monetization | Tags |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | [Same-Week Claude Code Department Floor Pack for Solo Operators](ideas/2026-12-07-claude-code-department-floor-pack.md) | ready | agent department and operating systems | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `Claude-Code`, `departments`, `handbook`, `approval-gates`, `morning-digest`, `services`, `b2b` |
 | 2026-12-06 | [Same-Week Agent Skill Vetting Floor Pack for Solo Operators](ideas/2026-12-06-agent-skill-vetting-floor-pack.md) | ready | agent security and skills operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `skills`, `security`, `MCP`, `vetting`, `least-privilege`, `supply-chain`, `services`, `b2b` |
 | 2026-12-05 | [Same-Week Agent Middle-Management Floor Pack for Solo Operators](ideas/2026-12-05-agent-middle-management-floor-pack.md) | ready | agent management and authority operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `middle-management`, `authority`, `approval`, `conflict`, `requirements`, `services`, `b2b` |
 | 2026-12-04 | [Same-Week Single-Agent Skills Floor Pack for Solo Operators](ideas/2026-12-04-single-agent-skills-floor-pack.md) | ready | agent cost and reliability operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `skills`, `single-agent`, `multi-agent`, `tokens`, `cost`, `overhead`, `services`, `b2b` |
@@ -28,6 +29,10 @@ Total ideas: 169
 | 2026-11-18 | [Same-Week Agent Token Efficiency Audit Pack for Solo Operators](ideas/2026-11-18-agent-token-efficiency-audit-pack.md) | ready | agent cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `tokens`, `cost`, `efficiency`, `waste`, `caching`, `routing`, `budget`, `services`, `b2b` |
 
 ## Summaries
+
+### [Same-Week Claude Code Department Floor Pack for Solo Operators](ideas/2026-12-07-claude-code-department-floor-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s business description into a cited Claude Code department floor pack with company handbook, per-department READMEs, lead-finder that never contacts, and morning decision-digest rules so the 37-minute empty-folder setup stays bounded instead of becoming rogue multi-agent overhead.
 
 ### [Same-Week Agent Skill Vetting Floor Pack for Solo Operators](ideas/2026-12-06-agent-skill-vetting-floor-pack.md)
 
