@@ -2,10 +2,11 @@
 
 Generated from `ideas/*.md` frontmatter.
 
-Total ideas: 170
+Total ideas: 171
 
 | Date | Idea | Status | Category | Effort | Monetization | Tags |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | [Same-Week Compact AI Stack Floor Pack for Solo Operators](ideas/2026-12-08-compact-ai-stack-floor-pack.md) | ready | solopreneur AI stack and cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `stack`, `cost`, `Claude`, `automation`, `n8n`, `Zapier`, `boundaries`, `services`, `b2b` |
 | 2026-12-07 | [Same-Week Claude Code Department Floor Pack for Solo Operators](ideas/2026-12-07-claude-code-department-floor-pack.md) | ready | agent department and operating systems | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `Claude-Code`, `departments`, `handbook`, `approval-gates`, `morning-digest`, `services`, `b2b` |
 | 2026-12-06 | [Same-Week Agent Skill Vetting Floor Pack for Solo Operators](ideas/2026-12-06-agent-skill-vetting-floor-pack.md) | ready | agent security and skills operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `skills`, `security`, `MCP`, `vetting`, `least-privilege`, `supply-chain`, `services`, `b2b` |
 | 2026-12-05 | [Same-Week Agent Middle-Management Floor Pack for Solo Operators](ideas/2026-12-05-agent-middle-management-floor-pack.md) | ready | agent management and authority operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `middle-management`, `authority`, `approval`, `conflict`, `requirements`, `services`, `b2b` |
@@ -29,6 +30,10 @@ Total ideas: 170
 | 2026-11-18 | [Same-Week Agent Token Efficiency Audit Pack for Solo Operators](ideas/2026-11-18-agent-token-efficiency-audit-pack.md) | ready | agent cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `tokens`, `cost`, `efficiency`, `waste`, `caching`, `routing`, `budget`, `services`, `b2b` |
 
 ## Summaries
+
+### [Same-Week Compact AI Stack Floor Pack for Solo Operators](ideas/2026-12-08-compact-ai-stack-floor-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s current tools, spend, and business description into a cited compact AI stack floor pack with ranked recommendations, monthly cost projection, light-automation wiring notes, and hard boundary rules so they stop overpaying and can run useful agents without token blowups or walled-garden lock-in.
 
 ### [Same-Week Claude Code Department Floor Pack for Solo Operators](ideas/2026-12-07-claude-code-department-floor-pack.md)
 
