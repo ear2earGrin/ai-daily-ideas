@@ -2,10 +2,11 @@
 
 Generated from `ideas/*.md` frontmatter.
 
-Total ideas: 171
+Total ideas: 172
 
 | Date | Idea | Status | Category | Effort | Monetization | Tags |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 | [Same-Week Agent Experiment Autopsy Pack for Solo Operators](ideas/2026-12-09-agent-experiment-autopsy-pack.md) | ready | agent experiment learning and cost control | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `experiment`, `autopsy`, `brief`, `waste`, `tokens`, `failure`, `services`, `b2b` |
 | 2026-12-08 | [Same-Week Compact AI Stack Floor Pack for Solo Operators](ideas/2026-12-08-compact-ai-stack-floor-pack.md) | ready | solopreneur AI stack and cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `stack`, `cost`, `Claude`, `automation`, `n8n`, `Zapier`, `boundaries`, `services`, `b2b` |
 | 2026-12-07 | [Same-Week Claude Code Department Floor Pack for Solo Operators](ideas/2026-12-07-claude-code-department-floor-pack.md) | ready | agent department and operating systems | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `Claude-Code`, `departments`, `handbook`, `approval-gates`, `morning-digest`, `services`, `b2b` |
 | 2026-12-06 | [Same-Week Agent Skill Vetting Floor Pack for Solo Operators](ideas/2026-12-06-agent-skill-vetting-floor-pack.md) | ready | agent security and skills operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `skills`, `security`, `MCP`, `vetting`, `least-privilege`, `supply-chain`, `services`, `b2b` |
@@ -30,6 +31,10 @@ Total ideas: 171
 | 2026-11-18 | [Same-Week Agent Token Efficiency Audit Pack for Solo Operators](ideas/2026-11-18-agent-token-efficiency-audit-pack.md) | ready | agent cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `tokens`, `cost`, `efficiency`, `waste`, `caching`, `routing`, `budget`, `services`, `b2b` |
 
 ## Summaries
+
+### [Same-Week Agent Experiment Autopsy Pack for Solo Operators](ideas/2026-12-09-agent-experiment-autopsy-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s failed or wasteful AI agent experiment logs, prompts, and outcomes into a cited autopsy pack with invented-job map, measured waste, and paste-ready narrower brief so the next run stops inventing work and burning tokens.
 
 ### [Same-Week Compact AI Stack Floor Pack for Solo Operators](ideas/2026-12-08-compact-ai-stack-floor-pack.md)
 
