@@ -2,10 +2,11 @@
 
 Generated from `ideas/*.md` frontmatter.
 
-Total ideas: 175
+Total ideas: 176
 
 | Date | Idea | Status | Category | Effort | Monetization | Tags |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | [Same-Week Agent Harness Improvement Floor Pack for Solo Operators](ideas/2026-12-13-agent-harness-improvement-floor-pack.md) | ready | agent harness and instruction operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `harness`, `instructions`, `rules`, `self-improve`, `traces`, `files`, `services`, `b2b` |
 | 2026-12-12 | [Same-Week Agent-Human Hire Floor Pack for Solo Operators](ideas/2026-12-12-agent-human-hire-floor-pack.md) | ready | agent-to-human delegation and hire operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `MCP`, `Freelancer`, `hire`, `approval`, `budget`, `hands`, `services`, `b2b` |
 | 2026-12-11 | [Same-Week Async Agent Coordination Floor Pack for Solo Operators](ideas/2026-12-11-async-agent-coordination-floor-pack.md) | ready | agent orchestration and concurrency control | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `async`, `concurrency`, `race-conditions`, `orchestration`, `Claude`, `Managed-Agents`, `services`, `b2b` |
 | 2026-12-10 | [Same-Week Agent Permission Ladder Pack for Solo Operators](ideas/2026-12-10-agent-permission-ladder-pack.md) | ready | agent permission and budget control | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `permission`, `approval`, `ladder`, `budget`, `gates`, `cloud-agents`, `services`, `b2b` |
@@ -34,6 +35,10 @@ Total ideas: 175
 | 2026-11-18 | [Same-Week Agent Token Efficiency Audit Pack for Solo Operators](ideas/2026-11-18-agent-token-efficiency-audit-pack.md) | ready | agent cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `tokens`, `cost`, `efficiency`, `waste`, `caching`, `routing`, `budget`, `services`, `b2b` |
 
 ## Summaries
+
+### [Same-Week Agent Harness Improvement Floor Pack for Solo Operators](ideas/2026-12-13-agent-harness-improvement-floor-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s recent agent run logs, failed traces, and current instruction/rule files into a cited harness-improvement pack with updated instruction files, rule diffs, before/after failure patterns, and paste-ready files so the solo can ship better surrounding files without retraining the model or guessing which notes to change.
 
 ### [Same-Week Agent-Human Hire Floor Pack for Solo Operators](ideas/2026-12-12-agent-human-hire-floor-pack.md)
 
