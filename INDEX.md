@@ -2,10 +2,11 @@
 
 Generated from `ideas/*.md` frontmatter.
 
-Total ideas: 177
+Total ideas: 178
 
 | Date | Idea | Status | Category | Effort | Monetization | Tags |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-15 | [Same-Week Local n8n Plain-English Workflow Floor Pack for Solo Operators](ideas/2026-12-15-local-n8n-plain-english-workflow-floor-pack.md) | ready | local automation and cost operations | small | per-setup fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `n8n`, `local`, `self-host`, `MCP`, `plain-English`, `cost`, `workflows`, `services`, `b2b` |
 | 2026-12-14 | [Same-Week Niche SMB Agent Setup Floor Pack for Solo Operators](ideas/2026-12-14-niche-smb-agent-setup-floor-pack.md) | ready | SMB agent implementation and support operations | small | per-setup fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `SMB`, `setup`, `expertise-gap`, `error-handling`, `walkthrough`, `support`, `services`, `b2b` |
 | 2026-12-13 | [Same-Week Agent Harness Improvement Floor Pack for Solo Operators](ideas/2026-12-13-agent-harness-improvement-floor-pack.md) | ready | agent harness and instruction operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `harness`, `instructions`, `rules`, `self-improve`, `traces`, `files`, `services`, `b2b` |
 | 2026-12-12 | [Same-Week Agent-Human Hire Floor Pack for Solo Operators](ideas/2026-12-12-agent-human-hire-floor-pack.md) | ready | agent-to-human delegation and hire operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `MCP`, `Freelancer`, `hire`, `approval`, `budget`, `hands`, `services`, `b2b` |
@@ -36,6 +37,11 @@ Total ideas: 177
 | 2026-11-18 | [Same-Week Agent Token Efficiency Audit Pack for Solo Operators](ideas/2026-11-18-agent-token-efficiency-audit-pack.md) | ready | agent cost operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `tokens`, `cost`, `efficiency`, `waste`, `caching`, `routing`, `budget`, `services`, `b2b` |
 
 ## Summaries
+
+### [Same-Week Local n8n Plain-English Workflow Floor Pack for Solo Operators](ideas/2026-12-15-local-n8n-plain-english-workflow-floor-pack.md)
+
+A one-person operator plus agents turns a solopreneur’s current cloud automation tasks and desired plain-English requests into a cited local n8n + MCP floor pack with install steps, sample workflows, cost-saving calc, and paste-ready prompts so agents build unlimited runs without per-task meters.
+
 
 ### [Same-Week Niche SMB Agent Setup Floor Pack for Solo Operators](ideas/2026-12-14-niche-smb-agent-setup-floor-pack.md)
 
