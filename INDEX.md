@@ -2,10 +2,11 @@
 
 Generated from `ideas/*.md` frontmatter.
 
-Total ideas: 185
+Total ideas: 186
 
 | Date | Idea | Status | Category | Effort | Monetization | Tags |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | [Same-Week First-Customer Discovery Floor Pack for Solo AI Builders](ideas/2026-12-23-first-customer-discovery-floor-pack.md) | ready | indie customer discovery and validation operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `discovery`, `validation`, `customers`, `outreach`, `grounded`, `services`, `b2b` |
 | 2026-12-22 | [Same-Week AI Service Marketing Sample and Personalized Outreach Floor Pack for Solo Operators](ideas/2026-12-22-ai-service-marketing-sample-outreach-floor-pack.md) | ready | agent marketing and outreach operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `marketing`, `outreach`, `sample`, `content`, `personalization`, `services`, `b2b` |
 | 2026-12-21 | [Same-Week Agent Net-Time-Saved and Supervision Floor Pack for Solo Operators](ideas/2026-12-21-agent-net-time-saved-supervision-floor-pack.md) | ready | agent time economics and supervision operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `supervision`, `time-saved`, `net-time`, `guardrails`, `handoff`, `services`, `b2b` |
 | 2026-12-20 | [Same-Week Agent Context Silo and Knowledge Tree Floor Pack for Solo Operators](ideas/2026-12-20-agent-context-silo-knowledge-tree-floor-pack.md) | ready | agent context isolation and knowledge operations | small | per-pack fees and monthly retainers | `agents`, `solopreneur`, `indie-hackers`, `freelance`, `small-business`, `context`, `silo`, `knowledge-tree`, `Obsidian`, `CLAUDE.md`, `context-rot`, `services`, `b2b` |
